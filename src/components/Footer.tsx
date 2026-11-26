@@ -77,6 +77,11 @@ export default function Footer() {
 							</Link>
 						</li>
 						<li>
+							<Link href="/om#test-tablaid" className={footerLinkClass}>
+								Bli med og test Tablaid
+							</Link>
+						</li>
+						<li>
 							<Link href="/support" className={footerLinkClass}>
 								Støtt Tablaid (formål oppdateres)
 							</Link>

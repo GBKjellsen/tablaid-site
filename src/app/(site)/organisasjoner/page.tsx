@@ -20,7 +20,7 @@ const offerDetails = [
 const steps = [
 	{
 		title: "Registrer organisasjonen",
-		text: "Opprett en organisasjonskonto og fyll ut opplysningene som kreves for å identifisere og vurdere organisasjonen.",
+		text: "Opprett en organisasjonskonto på Tablaid.no og fyll ut opplysningene som kreves for å identifisere og vurdere organisasjonen.",
 	},
 	{
 		title: "Beskriv tilbudet",
@@ -36,8 +36,8 @@ const steps = [
 		text: "Når tilbudet er godkjent og publisert, kan brukere oppdage det gjennom Tablaid.",
 	},
 	{
-		title: "Følg opp tilbudet",
-		text: "Organisasjoner skal kunne administrere informasjon om tilbudene sine og få tilgang til den statistikken som tilbys gjennom organisasjonsløsningen. Detaljene rundt administrasjon og statistikk vil bli beskrevet nærmere når funksjonene er endelig fastsatt.",
+		title: "Hold informasjonen oppdatert",
+		text: "Sørg for at informasjon om tilbud, kontaktmuligheter og tidspunkt er korrekt og oppdatert. Gjennom organisasjonsløsningen ønsker vi å gjøre det enkelt å administrere tilbudene deres.",
 	},
 ];
 
@@ -45,6 +45,7 @@ export default function OrganisasjonerPage() {
 	return (
 		<main>
 			<HeroSection />
+			<BenefitsSection />
 			<WhoSection />
 			<HowItWorksSection />
 			<TrustSection />
@@ -69,8 +70,37 @@ function HeroSection() {
 					andre relevante tilbud.
 				</p>
 				<Link href="/signup" className="button-primary mt-8 inline-flex">
-					Søk om organisasjonskonto
+					Søk om organisasjonskonto på nettsiden
 				</Link>
+			</div>
+		</section>
+	);
+}
+
+function BenefitsSection() {
+	return (
+		<section className="mx-[7vw] py-16 section-dark">
+			<div className="mx-auto max-w-(--max-w) px-6">
+				<h2 className="text-3xl font-semibold text-white">
+					Hvorfor gjøre tilbudene deres tilgjengelige i Tablaid?
+				</h2>
+				<p className="mt-4 max-w-3xl text-(--text-secondary)">
+					Tablaid ønsker å gjøre det enklere for mennesker å oppdage
+					helsefremmende aktiviteter og tilbud som kan være relevante for dem.
+				</p>
+				<p className="mt-3 max-w-3xl text-(--text-secondary)">
+					For organisasjoner kan Tablaid være en supplerende kanal for å
+					synliggjøre eksisterende tilbud og nå mennesker som ellers kanskje
+					ikke ville ha kjent til dem.
+				</p>
+				<p className="mt-3 max-w-3xl text-(--text-secondary)">
+					På sikt er ambisjonen å knytte informasjon om medisinenes bruksområder
+					til relevante tilbud, uten at organisasjonene får tilgang til
+					brukernes individuelle helseopplysninger.
+				</p>
+				<p className="mt-3 max-w-3xl text-(--text-secondary)">
+					Det er for tiden ingen avgift for å publisere tilbud gjennom Tablaid.
+				</p>
 			</div>
 		</section>
 	);
@@ -140,10 +170,11 @@ function TrustSection() {
 					tilbudet, og hva det innebærer.
 				</p>
 				<p className="mt-3 max-w-3xl text-(--text-secondary)">
-					Kontrollen er ikke en garanti for kvaliteten på selve aktiviteten
-					eller for at tilbudet passer for alle. Organisasjonen som tilbyr
-					aktiviteten, har ansvar for innholdet og gjennomføringen av sitt
-					tilbud.
+					Organisasjonen har ansvar for at informasjon og kontakt- eller
+					påmeldingsopplysninger er korrekte og oppdaterte, samt for innhold,
+					gjennomføring og eventuell oppfølging av personer som tar kontakt.
+					Tablaids kontroll er ikke en garanti for kvaliteten på aktiviteten
+					eller for at tilbudet passer for alle.
 				</p>
 			</div>
 		</section>
@@ -162,10 +193,11 @@ function PrivacySection() {
 					helseopplysninger om brukerne gjennom tilbudsplattformen.
 				</p>
 				<p className="mt-3 max-w-3xl text-(--text-secondary)">
-					Organisasjonsløsningen er planlagt med anonymisert statistikk som kan
-					gi innsikt i interessen for tilbudene. Hvilke målinger som blir
-					tilgjengelige, hvordan de presenteres, og hvordan anonymitet sikres,
-					må fastsettes før funksjonen beskrives mer detaljert.
+					Som en del av videreutviklingen ønsker vi å gjøre relevant,
+					anonymisert statistikk tilgjengelig for organisasjonene. Målet er å
+					gi innsikt i interessen for tilbudene uten å identifisere
+					enkeltbrukere. Nærmere informasjon gis når funksjonaliteten er
+					avklart.
 				</p>
 			</div>
 		</section>
@@ -187,12 +219,15 @@ function RegisterSection() {
 					<Link href="/signup" className="button-primary">
 						Opprett organisasjonskonto
 					</Link>
-					<Link href="/kontakt" className="button-secondary">
-						Kontakt oss
+					<Link href="/login" className="button-secondary">
+						Logg inn som organisasjon
 					</Link>
 				</div>
 				<p className="mt-4 text-sm text-(--text-secondary)">
-					Har dere spørsmål om registrering eller publisering?
+					Har dere spørsmål om registrering eller publisering?{" "}
+					<Link href="/kontakt" className="text-emerald-300 hover:text-emerald-200">
+						Kontakt oss
+					</Link>
 				</p>
 			</div>
 		</section>

@@ -6,6 +6,8 @@ const offerTypes = [
 	"Kurs og temakvelder",
 	"Tilbud fra pasient- og interesseorganisasjoner",
 	"Aktiviteter og møteplasser med helserelatert tematikk",
+	"Fysiske aktiviteter og tilrettelagte treningstilbud",
+	"Aktiviteter som støtter forebygging, habilitering og rehabilitering",
 ];
 
 const steps = [
@@ -20,6 +22,8 @@ export default function LavterskeltilbudPage() {
 	return (
 		<main>
 			<HeroSection />
+			<HealthAndFunctionSection />
+			<FuturePossibilitiesSection />
 			<OfferTypesSection />
 			<HowToSection />
 			<ControlledOrganizationsSection />
@@ -35,17 +39,86 @@ function HeroSection() {
 		<section className="section-dark mx-[7vw] px-6 py-20 sm:py-24">
 			<div className="mx-auto max-w-(--max-w) text-center">
 				<h1 className="text-4xl font-bold text-white sm:text-5xl">
-					Finn helserelaterte tilbud som kan passe for deg
+					Lavterskeltilbud – muligheter for helse, fellesskap og mestring
 				</h1>
 				<p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-(--text-secondary)">
-					Det kan være vanskelig å finne grupper, møteplasser og aktiviteter som
-					er relevante for egen livssituasjon. Lavterskeltilbud i Tablaid samler
-					informasjon om helserelaterte tilbud slik at det blir enklere å
-					oppdage muligheter.
+					Å ta vare på egen helse handler om mer enn medisiner og behandling.
+					Aktivitet, kunnskap og sosialt fellesskap kan være viktige deler av et
+					godt og selvstendig liv. Lavterskeltilbud samler informasjon om
+					aktiviteter og tilbud slik at det blir enklere å oppdage muligheter
+					som kan være relevante for deg.
 				</p>
-				<p className="mx-auto mt-4 max-w-3xl text-(--text-secondary)">
-					Du kan utforske tilbud fra organisasjoner som arbeider med
-					informasjon, støtte, aktivitet og fellesskap.
+			</div>
+		</section>
+	);
+}
+
+function HealthAndFunctionSection() {
+	return (
+		<section className="mx-[7vw] py-20 section-lighter">
+			<div className="mx-auto max-w-(--max-w) px-6">
+				<h2 className="text-3xl font-semibold text-white">
+					Ta vare på det du har – og utvikle nye muligheter
+				</h2>
+				<div className="mt-8 grid gap-6 lg:grid-cols-3">
+					<article className="card">
+						<h3 className="text-lg font-semibold text-emerald-300">
+							Forebygging og vedlikehold av egen helse
+						</h3>
+						<p className="mt-3 text-(--text-secondary)">
+							Du trenger ikke ha opplevd sykdom eller funksjonstap for å ha
+							nytte av helsefremmende aktiviteter. Gode vaner, fysisk og sosial
+							aktivitet og kunnskap kan bidra til å opprettholde helse og
+							funksjon over tid.
+						</p>
+					</article>
+					<article className="card">
+						<h3 className="text-lg font-semibold text-emerald-300">
+							Habilitering – utvikling og mestring
+						</h3>
+						<p className="mt-3 text-(--text-secondary)">
+							Habilitering handler om å utvikle og vedlikeholde ferdigheter og
+							funksjon, og støtte muligheten til å delta i hverdagen, særlig for
+							personer med medfødte eller tidlig ervervede funksjonsnedsettelser.
+						</p>
+					</article>
+					<article className="card">
+						<h3 className="text-lg font-semibold text-emerald-300">
+							Rehabilitering – gjenvinne og styrke funksjon
+						</h3>
+						<p className="mt-3 text-(--text-secondary)">
+							Rehabilitering handler om å gjenvinne, opprettholde eller forbedre
+							funksjon og mestring etter sykdom, skade eller andre endringer i
+							helsesituasjonen.
+						</p>
+					</article>
+				</div>
+				<p className="mt-6 max-w-3xl text-(--text-secondary)">
+					Gjennom Lavterskeltilbud ønsker Tablaid å synliggjøre muligheter som
+					kan støtte disse ulike behovene.
+				</p>
+			</div>
+		</section>
+	);
+}
+
+function FuturePossibilitiesSection() {
+	return (
+		<section className="mx-[7vw] py-16 section-dark">
+			<div className="mx-auto max-w-(--max-w) px-6">
+				<h2 className="text-3xl font-semibold text-white">
+					Fra medisinoversikt til nye muligheter for egen helse
+				</h2>
+				<p className="mt-4 max-w-3xl text-(--text-secondary)">
+					Medisinene vi bruker, kan være knyttet til ulike helseutfordringer og
+					behandlingsbehov. Tablaids ambisjon er å knytte informasjon om
+					registrerte medisiner og deres bruksområder til relevante
+					helsefremmende aktiviteter og tilbud.
+				</p>
+				<p className="mt-3 max-w-3xl text-(--text-secondary)">
+					På denne måten ønsker vi å gjøre det enklere å oppdage muligheter
+					også uten at du på forhånd vet hva du skal lete etter. Medisinskapet
+					og Lavterskeltilbud skal utfylle hverandre.
 				</p>
 			</div>
 		</section>
@@ -126,12 +199,12 @@ function YourChoiceSection() {
 		<section className="mx-[7vw] py-16 section-dark">
 			<div className="mx-auto max-w-(--max-w) px-6 text-center">
 				<h2 className="text-3xl font-semibold text-white">
-					Ditt valg – på dine premisser
+					Dine muligheter – dine valg
 				</h2>
 				<p className="max-w-3xl mx-auto mt-4 text-(--text-secondary)">
-					Et tilbud kan være relevant uten at det nødvendigvis er riktig for
-					deg. Du står fritt til å utforske informasjonen og selv vurdere om du
-					vil delta.
+					Du vurderer selv hvilke tilbud som passer for deg. At et tilbud vises
+					i Tablaid, betyr ikke at det er en medisinsk anbefaling eller at det
+					nødvendigvis passer for alle.
 				</p>
 			</div>
 		</section>
@@ -144,14 +217,10 @@ function PrivacySection() {
 			<div className="mx-auto max-w-(--max-w) px-6">
 				<h2 className="text-2xl font-semibold text-white">Personvern</h2>
 				<p className="mt-4 max-w-3xl text-(--text-secondary)">
-					Organisasjoner skal ikke få tilgang til identiteten din eller dine
-					individuelle helseopplysninger gjennom tilbudsplattformen. Eventuell
-					statistikk som deles med organisasjoner, skal være anonymisert.
-				</p>
-				<p className="mt-3 max-w-3xl text-(--text-secondary)">
-					Hvordan Tablaid bruker opplysninger for å vise eller tilpasse tilbud,
-					må beskrives i personvernerklæringen når denne funksjonen er endelig
-					avklart.
+					Organisasjoner som publiserer tilbud i Tablaid, får ikke tilgang til
+					identiteten din eller dine individuelle helseopplysninger gjennom
+					tilbudsplattformen. Dersom du selv velger å kontakte en organisasjon,
+					bestemmer du hvilke opplysninger du ønsker å gi i den forbindelse.
 				</p>
 			</div>
 		</section>
@@ -163,7 +232,7 @@ function OrganizationsCtaSection() {
 		<section className="px-6 py-20 section-soft">
 			<div className="mx-auto max-w-(--max-w) text-center">
 				<h2 className="text-3xl font-semibold text-white">
-					Har organisasjonen din et relevant tilbud?
+					Har organisasjonen deres et relevant tilbud?
 				</h2>
 				<p className="max-w-3xl mx-auto mt-4 text-(--text-secondary)">
 					Organisasjoner kan søke om registrering og sende inn tilbud for

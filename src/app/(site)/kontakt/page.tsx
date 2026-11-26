@@ -62,9 +62,8 @@ export default function KontaktPage() {
 							<h2 className="text-xl font-semibold text-emerald-300">
 								Samarbeid og presse
 							</h2>
-							<p className="mt-3 text-sm text-slate-400">
-								Kontakt: [bekreftet kontaktperson eller e-postadresse –
-								oppdateres senere]
+							<p className="mt-3 text-(--text-secondary)">
+								Kontaktinformasjon for samarbeid og presse kommer.
 							</p>
 						</article>
 
@@ -85,11 +84,25 @@ export default function KontaktPage() {
 								Brukerstøtte
 							</h2>
 							<p className="mt-3 text-(--text-secondary)">
-								For spørsmål om bruk av appen:{" "}
-								<span className="text-sm text-slate-400">
-									[supportkanal oppdateres før publisering]
-								</span>
+								Informasjon om brukerstøtte for appen kommer.
 							</p>
+						</article>
+
+						<article className="card md:col-span-2">
+							<h2 className="text-xl font-semibold text-emerald-300">
+								Tilbakemeldinger fra testbrukere
+							</h2>
+							<p className="mt-3 text-(--text-secondary)">
+								Dersom du deltar i utprøvingen av Tablaid, kan du melde inn
+								feil, dele erfaringer og sende forslag til forbedringer direkte
+								gjennom appen.
+							</p>
+							<Link
+								href="/om#test-tablaid"
+								className="mt-4 inline-block text-emerald-300 hover:text-emerald-200"
+							>
+								Les mer om testing av Tablaid →
+							</Link>
 						</article>
 					</div>
 				</div>

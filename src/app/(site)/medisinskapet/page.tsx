@@ -3,43 +3,47 @@ import Link from "next/link";
 
 const features = [
 	{
-		title: "Samle legemidlene dine",
-		text: "Registrer legemidlene dine og få en samlet oversikt over det du har lagt inn.",
+		title: "Samle medisinene dine på ett sted",
+		text: "Få en samlet oversikt over medisinene du har registrert, med informasjon om dosering, inntak og beholdning.",
 	},
 	{
-		title: "Registrer dosering og inntak",
-		text: "Legg inn relevant doseringsinformasjon og registrer inntak. Registreringen kan hjelpe deg med å holde oversikt over rutinene dine.",
+		title: "Få støtte til å huske medisinene dine",
+		text: "Bruk påminnelser som støtte for dine daglige medisinrutiner.",
 	},
 	{
-		title: "Følg med på beholdningen",
-		text: "Hold oversikt over hvor mye du har igjen, og bruk påminnelser om etterfylling for å planlegge videre.",
+		title: "Registrer medisininntak",
+		text: "Registrer når du har tatt medisinene dine og følg med på egne rutiner. Der funksjonen er tilgjengelig, kan du også registrere uteblitt inntak og eventuelt notere årsaken.",
 	},
 	{
-		title: "Finn legemidler",
-		text: "Søk i legemiddeldatabasen eller bruk tilgjengelig skanning for å legge inn legemiddelinformasjon.",
+		title: "Hold oversikt over beholdningen",
+		text: "Følg med på hvor mye du har igjen. Påminnelser om etterfylling kan gjøre det enklere å planlegge før du går tom.",
 	},
 	{
-		title: "Bruk notater",
-		text: "Registrer notater om for eksempel glemte doser, endringer i beholdning eller opplevde bivirkninger. Notatene gir deg en oversikt over det du selv har registrert.",
+		title: "Finn og legg til medisiner",
+		text: "Søk i legemiddeldatabasen eller bruk tilgjengelige skannefunksjoner for å legge til medisiner.",
+	},
+	{
+		title: "Legg til egne notater",
+		text: "Noter spørsmål, endringer eller opplevde bivirkninger du ønsker å huske eller ta opp med lege eller apotek.",
 	},
 ];
 
 const steps = [
 	{
-		title: "Legg til legemidlene dine",
-		text: "Finn legemidlene ved å søke i legemiddeldatabasen, eller bruk støttet skanning av strekkode eller QR-kode der dette er tilgjengelig. Legg deretter legemidlene til i det digitale medisinskapet ditt.",
+		title: "Legg til medisinene dine",
+		text: "Søk i legemiddeldatabasen eller bruk støttet skanning av strekkode eller QR-kode der dette er tilgjengelig.",
 	},
 	{
-		title: "Sett opp oversikten din",
-		text: "Registrer dosering og hvor ofte legemidlene skal tas, basert på informasjonen du har fått fra lege eller apotek.",
+		title: "Tilpass medisinoversikten din",
+		text: "Registrer dosering og hyppighet i tråd med instruksjonene fra lege eller apotek.",
 	},
 	{
-		title: "Følg med i hverdagen",
-		text: "Bruk oversikten til å holde øye med beholdningen og eventuelle påminnelser. Påminnelser kan hjelpe deg med å holde oversikt over rutinene dine, men erstatter ikke egne vurderinger eller råd fra helsepersonell.",
+		title: "Etabler dine egne rutiner",
+		text: "Bruk påminnelser og beholdningsoversikten som støtte i hverdagen.",
 	},
 	{
-		title: "Registrer inntak og legg til egne notater",
-		text: "Marker om du har tatt legemidlet. Hvis du ikke tok det, kan du registrere årsaken. Du kan også notere hendelser som påvirker beholdningen, skrive ned spørsmål eller registrere opplevde bivirkninger som du ønsker å ta opp med helsepersonell.",
+		title: "Registrer og følg med",
+		text: "Registrer medisininntak manuelt eller ved hjelp av SmartTag. Følg med på egne registreringer og legg til notater ved behov.",
 	},
 ];
 
@@ -48,11 +52,12 @@ export default function MedisinskapetPage() {
 		<main>
 			<HeroSection />
 			<FeaturesSection />
-			<GettingStartedSection />
 			<SmartTagSection />
+			<GettingStartedSection />
 			<MedicationAdviceSection />
 			<SharingSection />
 			<ImportantInformationSection />
+			<FAQSection />
 		</main>
 	);
 }
@@ -63,18 +68,13 @@ function HeroSection() {
 			<div className="mx-auto grid max-w-(--max-w) items-center gap-10 lg:grid-cols-2">
 				<div>
 					<h1 className="text-4xl font-bold text-white sm:text-5xl">
-						Medisinskapet – oversikt over legemidlene dine
+						Medisinskapet – bedre oversikt og enklere medisinrutiner
 					</h1>
 					<p className="mt-6 text-lg leading-relaxed text-(--text-secondary)">
-						Med Medisinskapet kan du samle legemidlene dine i én oversikt,
-						registrere dosering og følge med på medisinrutinene dine. Du kan
-						holde oversikt over beholdningen, registrere inntak og skrive egne
-						notater.
-					</p>
-					<p className="mt-4 text-(--text-secondary)">
-						Tablaid har verktøy som kan støtte medisinrutinene dine i hverdagen.
-						Du beholder selv ansvaret for legemiddelbruken din og følger
-						instruksjonene fra lege, apotek og pakningsvedlegg.
+						Medisinskapet i Tablaid gir deg en samlet oversikt over medisinene
+						dine og praktiske verktøy som kan gjøre det enklere å følge opp
+						medisinrutinene i hverdagen. Med SmartTag kan du også forenkle
+						registreringen av medisininntak.
 					</p>
 				</div>
 				<div className="relative mx-auto w-full max-w-md overflow-hidden rounded-3xl border border-white/10 bg-slate-900/60">
@@ -97,7 +97,7 @@ function FeaturesSection() {
 		<section className="mx-[7vw] py-20 section-lighter">
 			<div className="mx-auto max-w-(--max-w) px-6">
 				<h2 className="text-3xl font-semibold text-white">
-					Hva kan du gjøre i Medisinskapet?
+					Hva kan du gjøre med Medisinskapet?
 				</h2>
 				<div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 					{features.map((feature) => (
@@ -118,10 +118,10 @@ function FeaturesSection() {
 
 function GettingStartedSection() {
 	return (
-		<section className="mx-[7vw] py-20 section-dark">
+		<section className="mx-[7vw] py-20 section-lighter">
 			<div className="mx-auto max-w-(--max-w) px-6">
 				<h2 className="text-3xl font-semibold text-white">
-					Slik kommer du i gang
+					Slik kommer du i gang med Medisinskapet
 				</h2>
 				<ol className="mt-8 grid list-none gap-6 sm:grid-cols-2">
 					{steps.map((step, index) => (
@@ -143,18 +143,27 @@ function GettingStartedSection() {
 
 function SmartTagSection() {
 	return (
-		<section className="mx-[7vw] py-16 section-lighter">
+		<section className="mx-[7vw] py-16 section-dark">
 			<div className="mx-auto grid max-w-(--max-w) items-center gap-8 px-6 md:grid-cols-[1fr_auto]">
 				<div>
 					<h2 className="text-3xl font-semibold text-white">
-						SmartTag – en snarvei til registrering
+						Tablaid SmartTag – enklere registrering av medisininntak
 					</h2>
 					<p className="mt-4 max-w-3xl text-(--text-secondary)">
-						SmartTag bruker NFC-teknologi for å gjøre registrering av
-						legemiddelinntak enklere. Når du bruker en støttet etikett med
-						telefonen, kan du registrere inntak uten å måtte finne frem til
-						hvert legemiddel manuelt. Nøyaktig hvordan SmartTag fungerer,
-						avhenger av støtten i appen og på telefonen din.
+						Med Tablaid SmartTag kan du registrere medisininntak ved å holde
+						mobilen mot en NFC-brikke, uten å måtte lete frem det aktuelle
+						legemidlet manuelt i appen.
+					</p>
+					<p className="mt-3 max-w-3xl text-(--text-secondary)">
+						SmartTag er et alternativ til manuell registrering og en integrert
+						del av Medisinskapet.
+					</p>
+					<p className="mt-3 max-w-3xl text-(--text-secondary)">
+						Medisinskapet gir deg oversikten. SmartTag gjør det enklere å bruke
+						den i hverdagen.
+					</p>
+					<p className="mt-3 max-w-3xl text-(--text-secondary)">
+						Funksjonen krever en kompatibel mobiltelefon og støttet NFC-brikke.
 					</p>
 					<div className="mt-6 flex flex-col gap-3 sm:flex-row">
 						<Link href="/smarttag" className="button-primary">
@@ -181,16 +190,18 @@ function MedicationAdviceSection() {
 	return (
 		<section className="mx-[7vw] py-16 section-dark">
 			<div className="mx-auto max-w-(--max-w) px-6 text-center">
-				<h2 className="text-3xl font-semibold text-white">Legemiddelvett</h2>
+				<h2 className="text-3xl font-semibold text-white">
+					Legemiddelvett – kunnskap for gode medisinrutiner
+				</h2>
 				<p className="mx-auto mt-3 max-w-2xl text-(--text-secondary)">
-					Praktiske råd om rutiner, oppbevaring, pakningsvedlegg og når du bør
-					kontakte helsepersonell.
+					Finn praktiske råd om bruk og oppbevaring av medisiner, rutiner og
+					spørsmål det kan være nyttig å ta opp med lege eller apotek.
 				</p>
 				<Link
 					href="/medisinskapet/legemiddelvett"
 					className="mt-5 inline-block text-emerald-300 hover:text-emerald-200"
 				>
-					Les alle rådene i Legemiddelvett →
+					Les Legemiddelvett →
 				</Link>
 			</div>
 		</section>
@@ -202,19 +213,18 @@ function SharingSection() {
 		<section className="mx-[7vw] py-16 section-lighter">
 			<div className="mx-auto max-w-(--max-w) px-6 text-center">
 				<h2 className="text-3xl font-semibold text-white">
-					Bruk Medisinskapet på din måte
+					Din medisinoversikt – på dine premisser
 				</h2>
 				<p className="mx-auto mt-4 max-w-3xl text-(--text-secondary)">
-					Du kan bruke Medisinskapet til å holde oversikt over egne legemidler.
-					Hvis du ønsker det, kan du også dele utvalgte legemidler med en person
-					du stoler på. Du bestemmer selv hva du deler, og du kan velge å ikke
-					dele noe.
+					Hvis du ønsker støtte fra familie, pårørende eller andre du stoler på,
+					kan du bruke Profildeling til å gi dem innsyn i utvalgt informasjon.
+					Du trenger ikke dele informasjon for å bruke Medisinskapet.
 				</p>
 				<Link
 					href="/for-deg#deling"
 					className="mt-5 inline-block text-emerald-300 hover:text-emerald-200"
 				>
-					Les om deling med pårørende →
+					Les om profildeling →
 				</Link>
 			</div>
 		</section>
@@ -225,18 +235,61 @@ function ImportantInformationSection() {
 	return (
 		<section className="mx-[7vw] py-16 section-dark">
 			<div className="mx-auto max-w-(--max-w) px-6">
-				<h2 className="text-2xl font-semibold text-white">Hva bør du vite?</h2>
+				<h2 className="text-2xl font-semibold text-white">Viktig å vite</h2>
 				<div className="mt-4 space-y-3 text-(--text-secondary)">
 					<p>
-						Tablaid er et verktøy for oversikt og registrering. Appen erstatter
-						ikke råd fra lege eller apotek, og registreringer og påminnelser må
-						ikke brukes som grunnlag for å endre dosering uten å avklare dette
-						med helsepersonell.
+						Tablaid er et verktøy for oversikt, registrering og støtte til egne
+						medisinrutiner. Appen erstatter ikke individuell rådgivning fra lege
+						eller apotek. Følg instruksjonene fra helsepersonell, og ikke endre
+						dosering eller behandling på grunnlag av registreringer eller
+						påminnelser i appen alene.
 					</p>
 					<p>
-						Notater om opplevde bivirkninger er brukerens egne registreringer
-						og er ikke en medisinsk vurdering.
+						Registreringer og egne notater gjenspeiler opplysningene du selv har
+						lagt inn, og utgjør ikke en medisinsk vurdering.
 					</p>
+				</div>
+			</div>
+		</section>
+	);
+}
+
+function FAQSection() {
+	return (
+		<section className="mx-[7vw] py-16 section-lighter">
+			<div className="mx-auto max-w-(--max-w) px-6">
+				<h2 className="text-3xl font-semibold text-white">Ofte stilte spørsmål</h2>
+				<div className="mt-8 space-y-6">
+					<div>
+						<h3 className="text-lg font-semibold text-white">Må jeg bruke SmartTag for å bruke Medisinskapet?</h3>
+						<p className="mt-2 text-(--text-secondary)">Nei. Du kan registrere medisininntak manuelt i appen.</p>
+					</div>
+					<div>
+						<h3 className="text-lg font-semibold text-white">Kan jeg bruke SmartTag med alle mobiltelefoner?</h3>
+						<p className="mt-2 text-(--text-secondary)">SmartTag krever en kompatibel mobiltelefon med støtte for NFC og den aktuelle funksjonen.</p>
+					</div>
+					<div>
+						<h3 className="text-lg font-semibold text-white">Kan jeg registrere at jeg ikke tok en medisin?</h3>
+						<p className="mt-2 text-(--text-secondary)">Du kan registrere uteblitt inntak og eventuelt notere årsaken dersom funksjonen er tilgjengelig i appversjonen du bruker.</p>
+					</div>
+					<div>
+						<h3 className="text-lg font-semibold text-white">Må jeg dele medisinoversikten min med andre?</h3>
+						<p className="mt-2 text-(--text-secondary)">Nei. Profildeling er frivillig.</p>
+					</div>
+					<div>
+						<h3 className="text-lg font-semibold text-white">Gir Tablaid råd om dosering?</h3>
+						<p className="mt-2 text-(--text-secondary)">Nei. Følg doseringsinstruksjonene fra lege eller apotek.</p>
+					</div>
+					<div>
+						<h3 className="text-lg font-semibold text-white">Kan Tablaid erstatte råd fra lege eller apotek?</h3>
+						<p className="mt-2 text-(--text-secondary)">Nei. Tablaid er et verktøy for oversikt og registrering, ikke en erstatning for individuell medisinsk rådgivning.</p>
+					</div>
+					<div>
+						<h3 className="text-lg font-semibold text-white">Hvordan finner jeg helserelaterte tilbud?</h3>
+						<p className="mt-2 text-(--text-secondary)">
+							Gjennom <Link href="/lavterskeltilbud" className="text-emerald-300 hover:text-emerald-200">Lavterskeltilbud</Link> kan du utforske aktiviteter, grupper, kurs og møteplasser.
+						</p>
+					</div>
 				</div>
 			</div>
 		</section>

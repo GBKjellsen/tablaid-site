@@ -2,20 +2,20 @@ import Link from "next/link";
 
 const sharingChoices = [
 	{
-		title: "Du velger informasjonen",
-		text: "Du kan tilpasse hva du deler med hver enkelt kontakt. Det kan omfatte informasjon om legemidler, doseringsfrekvens og notater, avhengig av hvilke opplysninger du har registrert og hvilke delingsvalg som er tilgjengelige.",
+		title: "Du velger hvem du deler med",
+		text: "Du bestemmer hvilke personer du vil gi tilgang til informasjon fra profilen din.",
 	},
 	{
-		title: "Den andre personen kan se – ikke endre",
-		text: "Personen du deler med, får innsyn i informasjonen du har gitt tilgang til. Vedkommende kan ikke endre opplysningene i profilen din gjennom delingen.",
+		title: "Du velger hva du deler",
+		text: "Du kan tilpasse delingen til hver enkelt kontakt, innenfor delingsmulighetene i appen. Du trenger ikke dele det samme med alle.",
 	},
 	{
-		title: "Delingen er frivillig",
-		text: "Du velger selv om du vil dele informasjon. Du kan også avslutte en deling når du ikke lenger ønsker at personen skal ha tilgang.",
+		title: "Andre kan se – ikke endre",
+		text: "Personene du deler med, får innsyn i opplysningene du har gitt dem tilgang til. De kan ikke endre opplysningene i profilen din gjennom delingsfunksjonen.",
 	},
 	{
-		title: "Tilpass delingen til hver person",
-		text: "Du kan velge ulike opplysninger for ulike kontakter. Du trenger ikke dele det samme med alle.",
+		title: "Du kan avslutte delingen",
+		text: "Deling er frivillig. Du kan avslutte den når du ikke lenger ønsker at personen skal ha tilgang.",
 	},
 ];
 
@@ -26,7 +26,7 @@ const sharingSteps = [
 	},
 	{
 		title: "Den pårørende ber om tilgang",
-		text: "Den pårørende bruker koden for å be om tilgang til informasjonen du har valgt å dele.",
+		text: "Ved hjelp av koden kan personen sende deg en forespørsel om tilgang.",
 	},
 	{
 		title: "Du godkjenner forespørselen",
@@ -34,7 +34,7 @@ const sharingSteps = [
 	},
 	{
 		title: "Du beholder kontrollen",
-		text: "Du kan når som helst avslutte delingen. Det er frivillig å dele, og du bestemmer selv hvilke legemidler du vil gjøre tilgjengelige.",
+		text: "Du kan avslutte delingen når du ønsker det.",
 	},
 ];
 
@@ -42,7 +42,6 @@ export default function ForDegPage() {
 	return (
 		<main>
 			<HeroSection />
-			<UseTablaidSection />
 			<SharingSection />
 			<SharingStepsSection />
 			<PrivacySection />
@@ -59,54 +58,12 @@ function HeroSection() {
 					Du bestemmer hvordan Tablaid passer inn i hverdagen din
 				</h1>
 				<p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-(--text-secondary)">
-					Tablaid er for voksne som ønsker bedre oversikt over egne legemidler
-					og medisinrutiner. Det er et verktøy du kan bruke til å holde oversikt
-					over legemidlene dine, dele informasjon med personer du stoler på og
-					oppdage helserelaterte tilbud.
+					Tablaid er for voksne som ønsker bedre oversikt over egen helsehverdag.
+					Noen ønsker først og fremst hjelp til å holde orden på medisinene sine.
+					Andre har nytte av støtte fra mennesker de stoler på eller ønsker å
+					finne relevante aktiviteter. Behovene kan endre seg over tid, og du
+					velger selv hvilke funksjoner du bruker.
 				</p>
-				<p className="mx-auto mt-4 max-w-3xl text-(--text-secondary)">
-					Du trenger ikke bruke alle funksjonene, for du velger selv hva du vil
-					bruke, og hvordan du vil bruke det.
-				</p>
-			</div>
-		</section>
-	);
-}
-
-function UseTablaidSection() {
-	return (
-		<section className="mx-[7vw] py-16 section-lighter">
-			<div className="mx-auto grid max-w-(--max-w) gap-8 px-6 md:grid-cols-2">
-				<div className="card">
-					<h2 className="text-2xl font-semibold text-emerald-300">
-						Bruk Tablaid på din måte
-					</h2>
-					<p className="mt-4 text-(--text-secondary)">
-						Noen ønsker først og fremst en oversikt over legemidler og
-						beholdning. Andre ønsker å registrere inntak mer detaljert eller
-						bruke funksjoner som gjør rutinene enklere å følge.
-					</p>
-					<p className="mt-3 text-(--text-secondary)">
-						Du velger selv hvordan du vil bruke funksjonene som er tilgjengelige
-						i Tablaid.
-					</p>
-				</div>
-				<div className="flex flex-col justify-center card">
-					<h2 className="text-2xl font-semibold text-white">
-						Medisinskapet er ditt
-					</h2>
-					<p className="mt-4 text-(--text-secondary)">
-						Samle legemidlene dine, følg med på beholdningen og registrer inntak
-						og egne notater. Du bestemmer selv hvilke av funksjonene du vil
-						bruke.
-					</p>
-					<Link
-						href="/medisinskapet"
-						className="inline-block mt-5 text-emerald-300 hover:text-emerald-200"
-					>
-						Les om Medisinskapet →
-					</Link>
-				</div>
 			</div>
 		</section>
 	);
@@ -118,39 +75,43 @@ function SharingSection() {
 			<div className="mx-auto max-w-(--max-w) px-6">
 				<div className="max-w-3xl mx-auto">
 					<h2 className="text-3xl font-semibold text-center text-white">
-						Del med pårørende — på dine premisser
-					</h2>
-					{/* <p className="mt-4 text-(--text-secondary)">
-						Noen ønsker å håndtere medisinene sine helt selv. Andre synes det er
-						nyttig å få støtte fra familie eller en annen person de stoler på.
-						Med Tablaid kan du velge om du vil dele informasjon, hvilken
-						informasjon du ønsker å dele og hvem du ønsker å dele den med.
-					</p>
-					<p className="mt-3 text-(--text-secondary)">
-						Hvis du ønsker det, kan du gi en godkjent person tilgang til utvalgt
-						informasjon. Målet er å gjøre det enklere å hjelpe når du ønsker
-						støtte, uten at du må gi fra deg kontrollen over egne opplysninger.
-						Du bestemmer selv hvilke legemidler du vil dele, og hvem du vil dele
-						dem med.
-					</p>
-					<p className="mt-6 text-xl font-semibold text-emerald-300">
 						Profildeling – støtte uten å gi fra deg kontrollen
+					</h2>
+					<p className="mt-4 text-(--text-secondary)">
+						Å ta vare på egen helse betyr ikke nødvendigvis at du må gjøre alt
+						alene. Med Profildeling i Tablaid kan du gi familie, pårørende eller
+						andre du har tillit til, innsyn i utvalgt informasjon. Det kan gjøre
+						det enklere for dem å forstå hvordan de kan støtte deg, samtidig som
+						du beholder selvstendigheten og kontrollen over egne opplysninger.
 					</p>
 					<p className="mt-3 text-(--text-secondary)">
-						Det kan være nyttig å la en person du stoler på, få innsyn i deler
-						av informasjonen din. Det kan for eksempel være en pårørende som
-						ønsker å hjelpe deg med å holde oversikt over legemidlene dine. Med
-						profildeling i Tablaid bestemmer du selv hvem du deler med, og
-						hvilken informasjon hver person får se.
-					</p> */}
+						For dem som står deg nær, kan det også gi trygghet å ha tilgang til
+						relevant informasjon når du selv ønsker å dele den.
+					</p>
+					<h3 className="mt-8 text-xl font-semibold text-white">
+						Når kan profildeling være nyttig?
+					</h3>
+					<p className="mt-3 text-(--text-secondary)">
+						Kanskje ønsker du at en pårørende skal ha oversikt over enkelte av
+						medisinene dine, eller kunne hjelpe deg med praktiske oppgaver
+						knyttet til medisinrutinene.
+					</p>
+					<p className="mt-3 text-(--text-secondary)">
+						Profildeling kan også være nyttig dersom behovet for støtte endrer
+						seg over tid, eller dersom menneskene du ønsker å involvere, bor et
+						annet sted.
+					</p>
 				</div>
 
+				<h3 className="mt-10 text-2xl font-semibold text-center text-white">
+					Du beholder kontrollen over dine opplysninger
+				</h3>
 				<div className="grid gap-6 mt-10 sm:grid-cols-2">
 					{sharingChoices.map((choice) => (
 						<article key={choice.title} className="card">
-							<h3 className="text-lg font-semibold text-emerald-300">
+							<h4 className="text-lg font-semibold text-emerald-300">
 								{choice.title}
-							</h3>
+							</h4>
 							<p className="mt-3 text-(--text-secondary)">{choice.text}</p>
 						</article>
 					))}
@@ -165,7 +126,7 @@ function SharingStepsSection() {
 		<section className="mx-[7vw] py-20 section-lighter">
 			<div className="mx-auto max-w-(--max-w) px-6">
 				<h2 className="text-3xl font-semibold text-center text-white">
-					Hvordan oppretter jeg deling?
+					Slik kommer du i gang med Profildeling
 				</h2>
 				<ol className="grid gap-6 mt-8 list-none sm:grid-cols-2">
 					{sharingSteps.map((step, index) => (
@@ -199,6 +160,9 @@ function PrivacySection() {
 				<p className="mt-4 text-sm text-slate-400">
 					Personvernsiden venter på oppdatering.
 				</p>
+				<Link href="/personvern" className="mt-5 inline-block text-emerald-300 hover:text-emerald-200">
+					Les om personvern →
+				</Link>
 			</div>
 		</section>
 	);
@@ -212,10 +176,10 @@ function OffersSection() {
 					Finn tilbud og møteplasser
 				</h2>
 				<p className="mx-auto mt-4 max-w-3xl text-(--text-secondary)">
-					Gjennom Lavterskeltilbud kan du utforske helserelaterte grupper, kurs,
-					seminarer, møteplasser og andre tilbud. Du må logge inn i appen for å
-					se tilbudene. Når du finner noe interessant, kan du lese informasjonen
-					som er tilgjengelig og følge opp videre slik tilbudet beskriver.
+					Gjennom Lavterskeltilbud kan du utforske aktiviteter, grupper, kurs
+					og møteplasser som kan støtte egen helse og funksjon. Logg inn i appen
+					for å se tilbudene og finne informasjon om hvordan du eventuelt kan
+					delta.
 				</p>
 				<p className="mx-auto mt-3 max-w-3xl text-(--text-secondary)">
 					Det er du som vurderer om et tilbud passer for deg. At et tilbud er

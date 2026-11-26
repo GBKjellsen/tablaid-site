@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Image from "next/image";
 
 export default function SmartTagOrderPage() {
@@ -9,9 +8,9 @@ export default function SmartTagOrderPage() {
       </h1>
 
       <p className="text-lg text-slate-300 text-center mb-10">
-        SmartTags gjør det raskt og enkelt å registrere medisininntak ved å 
-        holde telefonen inntil etiketten. NFC-etikettene fungerer med både iPhone 
-        og Android – ingen app-åpning nødvendig.
+        Med Tablaid SmartTag kan du registrere medisininntak ved å holde en
+        kompatibel mobiltelefon mot en støttet NFC-brikke, uten å lete frem
+        legemidlet manuelt i appen.
       </p>
 
       {/* CARD */}
@@ -30,8 +29,7 @@ export default function SmartTagOrderPage() {
           </h2>
 
           <p className="text-slate-300 mb-6 max-w-sm">
-            Rask og pålitelig registrering av medisiner. Perfekt for brukere, 
-            pårørende og kommuner som ønsker enkel og trygg etterlevelsesstøtte.
+            En alternativ måte å registrere medisininntak i Medisinskapet på.
           </p>
 
           {/* BUTTON */}

@@ -29,10 +29,5 @@
 		"eslint-config-next": "16.0.5",
 		"tailwindcss": "^4",
 		"typescript": "^5"
-	},
-	"overrides": {
-		"next": {
-			"sharp": "0.35.3"
-		}
 	}
 }

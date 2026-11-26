@@ -3,7 +3,7 @@ import Link from "next/link";
 const functions = [
 	{
 		title: "Medisinskapet",
-		text: "En samlet oversikt over registrerte legemidler, dosering, inntak, beholdning, påminnelser og notater.",
+		text: "En samlet oversikt over registrerte legemidler, dosering, inntak, beholdning, påminnelser og notater. Tablaid SmartTag bruker NFC-teknologi til å forenkle registrering av medisininntak.",
 	},
 	{
 		title: "Profildeling",
@@ -16,7 +16,7 @@ const functions = [
 ];
 
 const investmentGoals = [
-	"Videreutvikling av Medisinskapet, Profildeling og Lavterskeltilbud",
+	"Videreutvikling av Medisinskapet, inkludert SmartTag, Profildeling og Lavterskeltilbud",
 	"Utvikling og evaluering av tilleggsmoduler",
 	"Forbedring av brukeropplevelse og sentrale produktprosesser",
 	"Videre teknisk utvikling og arbeid med neste utviklingsfaser",
@@ -28,6 +28,7 @@ export default function InvestorPage() {
 			<HeroSection />
 			<ChallengeSection />
 			<SolutionSection />
+			<DistinctionSection />
 			<StatusSection />
 			<MarketSection />
 			<BusinessModelSection />
@@ -50,8 +51,8 @@ function HeroSection() {
 					helserelaterte lavterskeltilbud.
 				</p>
 				<p className="mx-auto mt-4 max-w-3xl text-(--text-secondary)">
-					Vi søker investorer som ønsker å bidra til videreutvikling av
-					produktet og den langsiktige utviklingen av Tablaid.
+					Vi ønsker dialog med investorer som ser mulighetene i brukervennlig
+					helseteknologi og ønsker å bidra til Tablaids videre utvikling.
 				</p>
 				<Link href="/kontakt" className="button-primary mt-8 inline-flex">
 					Ta kontakt om investering
@@ -105,6 +106,25 @@ function SolutionSection() {
 	);
 }
 
+function DistinctionSection() {
+	return (
+		<section className="mx-[7vw] py-16 section-dark">
+			<div className="mx-auto max-w-(--max-w) px-6">
+				<h2 className="text-3xl font-semibold text-white">
+					Det som kjennetegner Tablaid
+				</h2>
+				<p className="mt-4 max-w-3xl text-(--text-secondary)">
+					SmartTag er en praktisk snarvei i daglige medisinrutiner. Samtidig er
+					ambisjonen å knytte registrerte medisiners bruksområder til relevante
+					helsefremmende tilbud. Kombinasjonen av medisinoversikt, frivillig
+					deling og tilgang til aktiviteter gir et bredere perspektiv på egen
+					helse, med brukerens selvbestemmelse som utgangspunkt.
+				</p>
+			</div>
+		</section>
+	);
+}
+
 function StatusSection() {
 	return (
 		<section className="mx-[7vw] py-16 section-lighter">
@@ -113,14 +133,14 @@ function StatusSection() {
 					Produktstatus og videre utvikling
 				</h2>
 				<p className="mt-4 max-w-3xl text-(--text-secondary)">
-					De tre hovedfunksjonene er tilgjengelige i Tablaid. Arbeidet fremover
-					skal blant annet videreutvikle disse modulene, forbedre
-					brukeropplevelsen og undersøke muligheter for tilleggsmoduler.
+					Tablaid har tre hovedfunksjoner. Vi arbeider med å videreutvikle dem,
+					forbedre brukeropplevelsen og styrke sammenhengen mellom funksjonene.
 				</p>
 				<p className="mt-3 max-w-3xl text-(--text-secondary)">
-					Dette omfatter videre utviklingsarbeid knyttet til ICOPE og andre
-					mulige utvidelser. Slike tilleggsmoduler skal ikke forstås som ferdige
-					funksjoner i dagens produkt.
+					Appen inneholder også en funksjon for egenrapportering av
+					funksjonsnivå. På lengre sikt ønsker vi å utvikle flere enkle verktøy
+					som gjør det lettere å følge med på egen helse, funksjon og utvikling
+					over tid.
 				</p>
 
 				<h3 className="mt-8 text-xl font-semibold text-emerald-300">
@@ -193,11 +213,6 @@ function TeamSection() {
 				<h2 className="text-3xl font-semibold text-white">
 					Team og gjennomføring
 				</h2>
-				<p className="mt-4 max-w-3xl text-sm text-slate-400">
-					Team, styre, nøkkelkompetanse, relevante erfaringer og bekreftede
-					samarbeidspartnere fylles inn når oppdatert selskapsinformasjon
-					foreligger.
-				</p>
 				<Link href="/team" className="button-secondary mt-6 inline-flex">
 					Se team og styre
 				</Link>
