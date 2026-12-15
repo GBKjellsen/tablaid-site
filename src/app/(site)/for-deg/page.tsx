@@ -30,7 +30,7 @@ const sharingSteps = [
 	},
 	{
 		title: "Du godkjenner forespørselen",
-		text: "Delingen blir ikke etablert før du har bekreftet tilgangen. Det er du som bestemmer om forespørselen skal godkjennes.",
+		text: "Du bestemmer om forespørselen skal godkjennes, og hvilke opplysninger du ønsker å dele med personen.",
 	},
 	{
 		title: "Du beholder kontrollen",
@@ -42,6 +42,7 @@ export default function ForDegPage() {
 	return (
 		<main>
 			<HeroSection />
+			<FunctionAssessmentSection />
 			<SharingSection />
 			<SharingStepsSection />
 			<PrivacySection />
@@ -58,12 +59,56 @@ function HeroSection() {
 					Du bestemmer hvordan Tablaid passer inn i hverdagen din
 				</h1>
 				<p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-(--text-secondary)">
-					Tablaid er for voksne som ønsker bedre oversikt over egen helsehverdag.
-					Noen ønsker først og fremst hjelp til å holde orden på medisinene sine.
-					Andre har nytte av støtte fra mennesker de stoler på eller ønsker å
-					finne relevante aktiviteter. Behovene kan endre seg over tid, og du
-					velger selv hvilke funksjoner du bruker.
+					Tablaid gjør det enklere å følge opp egen helse og støtte mennesker du
+					bryr deg om. Noen ønsker først og fremst hjelp til å holde orden på
+					medisinene sine, mens andre ønsker å følge med på eget funksjonsnivå
+					eller finne relevante helsefremmende tilbud. For andre kan Tablaid være
+					et verktøy for å støtte noen som har valgt å dele informasjon med dem.
+					Behovene kan endre seg over tid, og du velger selv hvordan du ønsker å
+					bruke Tablaid.
 				</p>
+			</div>
+		</section>
+	);
+}
+
+function FunctionAssessmentSection() {
+	return (
+		<section
+			id="funksjonskartlegging"
+			className="mx-[7vw] scroll-mt-24 py-20 section-lighter"
+		>
+			<div className="mx-auto max-w-(--max-w) px-6">
+				<div className="max-w-3xl mx-auto">
+					<h2 className="text-3xl font-semibold text-white">
+						Funksjonskartlegging – hvordan mestrer du hverdagen?
+					</h2>
+					<p className="mt-4 text-(--text-secondary)">
+						Endringer i helse og funksjonsnivå skjer ofte gradvis. Det kan
+						derfor være vanskelig å legge merke til at daglige gjøremål blir mer
+						krevende eller at behovet for støtte endrer seg.
+					</p>
+					<p className="mt-3 text-(--text-secondary)">
+						I Tablaid kan du gjennom åtte spørsmål om hvordan du mestrer ulike
+						deler av hverdagen, få en indikasjon på eget funksjonsnivå. Resultatet
+						presenteres på en skala med ni nivåer.
+					</p>
+					<p className="mt-3 text-(--text-secondary)">
+						Ved å gjenta egenkartleggingen med jevne mellomrom kan du bli mer
+						bevisst på endringer i eget funksjonsnivå og hvordan du mestrer
+						hverdagen over tid.
+					</p>
+					<p className="mt-3 text-(--text-secondary)">
+						Egenkartleggingen er foreløpig primært tilpasset personer fra 65 år
+						og oppover, men kan også være relevant for yngre personer med
+						helseutfordringer.
+					</p>
+					<p className="mt-3 text-(--text-secondary)">
+						Tablaids egenkartlegging er inspirert av Clinical Frailty Scale
+						(CFS). Egenkartleggingen er ikke en validert klinisk CFS-vurdering
+						og erstatter ikke en faglig vurdering fra helsepersonell.
+					</p>
+				</div>
 			</div>
 		</section>
 	);
@@ -71,10 +116,10 @@ function HeroSection() {
 
 function SharingSection() {
 	return (
-		<section id="deling" className="mx-[7vw] scroll-mt-24 py-20 section-dark">
+		<section id="profildeling" className="mx-[7vw] scroll-mt-24 py-20 section-dark">
 			<div className="mx-auto max-w-(--max-w) px-6">
 				<div className="max-w-3xl mx-auto">
-					<h2 className="text-3xl font-semibold text-center text-white">
+					<h2 id="deling" className="text-3xl font-semibold text-center text-white">
 						Profildeling – støtte uten å gi fra deg kontrollen
 					</h2>
 					<p className="mt-4 text-(--text-secondary)">
@@ -92,14 +137,19 @@ function SharingSection() {
 						Når kan profildeling være nyttig?
 					</h3>
 					<p className="mt-3 text-(--text-secondary)">
-						Kanskje ønsker du at en pårørende skal ha oversikt over enkelte av
-						medisinene dine, eller kunne hjelpe deg med praktiske oppgaver
-						knyttet til medisinrutinene.
+						Kanskje ønsker du at en pårørende skal kunne hjelpe deg med å holde
+						oversikt over medisinene dine, følge opp medisinrutinene eller minne
+						deg på at en medisin snart må fornyes.
 					</p>
 					<p className="mt-3 text-(--text-secondary)">
-						Profildeling kan også være nyttig dersom behovet for støtte endrer
-						seg over tid, eller dersom menneskene du ønsker å involvere, bor et
-						annet sted.
+						Du kan også dele informasjon om lavterskeltilbud, slik at dere
+						sammen kan utforske aktiviteter og muligheter som kan være relevante
+						for deg.
+					</p>
+					<p className="mt-3 text-(--text-secondary)">
+						Profildeling kan være særlig nyttig dersom menneskene du ønsker å
+						involvere, bor et annet sted eller ikke har anledning til å møte deg
+						så ofte.
 					</p>
 				</div>
 
@@ -154,14 +204,26 @@ function PrivacySection() {
 					Personvern og kontroll
 				</h2>
 				<p className="mt-4 max-w-3xl text-(--text-secondary)">
-					Legemiddelopplysninger er personlige. Før du deler informasjon, bør du
-					vite hvilke opplysninger den andre personen får tilgang til.
+					Opplysninger om egen helse er personlige. I Tablaid velger du selv om
+					du ønsker å dele informasjon med andre, og hvilke opplysninger du gir
+					dem tilgang til.
 				</p>
-				<p className="mt-4 text-sm text-slate-400">
-					Personvernsiden venter på oppdatering.
+				<p className="mt-3 max-w-3xl text-(--text-secondary)">
+					Informasjonen du registrerer i appen, brukes blant annet til å gi deg
+					oversikt over egne medisiner, innsikt i eget funksjonsnivå og forslag
+					til relevante lavterskeltilbud. Vi legger vekt på personvern og
+					informasjonssikkerhet i utviklingen av Tablaid.
 				</p>
-				<Link href="/personvern" className="mt-5 inline-block text-emerald-300 hover:text-emerald-200">
-					Les om personvern →
+				<p className="mt-3 max-w-3xl text-(--text-secondary)">
+					I vår personvernerklæring kan du lese mer om hvilke opplysninger vi
+					behandler, hvordan de brukes og beskyttes, og hvilke rettigheter du
+					har.
+				</p>
+				<Link
+					href="/personvern"
+					className="mt-5 inline-block text-emerald-300 hover:text-emerald-200"
+				>
+					Les vår personvernerklæring →
 				</Link>
 			</div>
 		</section>
@@ -176,15 +238,14 @@ function OffersSection() {
 					Finn tilbud og møteplasser
 				</h2>
 				<p className="mx-auto mt-4 max-w-3xl text-(--text-secondary)">
-					Gjennom Lavterskeltilbud kan du utforske aktiviteter, grupper, kurs
-					og møteplasser som kan støtte egen helse og funksjon. Logg inn i appen
-					for å se tilbudene og finne informasjon om hvordan du eventuelt kan
-					delta.
+					Med utgangspunkt i medisinene du har registrert i Medisinskapet, viser
+					Tablaid forslag til helsefremmende tilbud som kan være relevante for
+					deg. Du kan blant annet bli kjent med aktiviteter, kurs,
+					selvhjelpsgrupper og møteplasser i nærmiljøet ditt.
 				</p>
 				<p className="mx-auto mt-3 max-w-3xl text-(--text-secondary)">
-					Det er du som vurderer om et tilbud passer for deg. At et tilbud er
-					oppført i Tablaid, betyr ikke at det er en medisinsk anbefaling eller
-					at det nødvendigvis passer for alle.
+					Det er du som vurderer om et tilbud passer for deg. Forslagene i appen
+					er ikke individuelle medisinske anbefalinger.
 				</p>
 				<Link
 					href="/lavterskeltilbud"

@@ -28,7 +28,7 @@ export default function LegemiddelvettPage() {
 			<section className="mx-[7vw] py-16 section-lighter">
 				<div className="mx-auto max-w-(--max-w) px-6">
 					<h2 className="mb-8 text-3xl font-semibold text-white">
-						Våre tolv Legemiddelvett-regler
+						De tolv anbefalingene
 					</h2>
 					<div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 						{medicationPrinciples.map((principle) => (
@@ -38,9 +38,6 @@ export default function LegemiddelvettPage() {
 							/>
 						))}
 					</div>
-					<p className="mt-8 text-sm text-slate-400">
-						Rådene, kildene og formuleringene gjennomgås og oppdateres.
-					</p>
 				</div>
 			</section>
 
@@ -66,8 +63,11 @@ export default function LegemiddelvettPage() {
 			<section className="mx-[7vw] py-16 section-dark">
 				<div className="mx-auto max-w-(--max-w) px-6">
 					<h2 className="text-3xl font-semibold text-white">
-						Om rådene i Legemiddelvett
+						Kilder og faglig grunnlag
 					</h2>
+					<p className="mt-4 max-w-3xl text-(--text-secondary)">
+						Kildehenvisningene vises sammen med hver anbefaling.
+					</p>
 					<p className="mt-4 max-w-3xl text-(--text-secondary)">
 						Har du spørsmål om egen medisinbruk, bør du kontakte lege eller
 						apotek.

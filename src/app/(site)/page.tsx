@@ -24,12 +24,12 @@ function HeroSection() {
 					Tablaid – bedre oversikt, mer kontroll og støtte i hverdagen
 				</h1>
 				<p className="mx-auto mt-6 max-w-3xl text-lg text-(--text-secondary)">
-					Tablaid gjør det enklere å holde oversikt over medisinene dine, dele
-					informasjon med mennesker du stoler på og finne aktiviteter og tilbud
-					som kan støtte egen helse.
+					Tablaid gjør det enklere å holde oversikt over medisinene dine, få
+					innsikt i eget funksjonsnivå, involvere mennesker du stoler på og
+					oppdage tilbud og aktiviteter som kan støtte egen helse.
 				</p>
-				<p className="mt-4 font-semibold text-emerald-400">
-					Tre funksjoner. Én app. På dine premisser.
+				<p className="mt-4 text-xl font-semibold text-emerald-400">
+					Din helse. Din hverdag. På dine premisser.
 				</p>
 				<div className="flex flex-col justify-center gap-3 mt-8 sm:flex-row">
 					<Link href="/medisinskapet" className="button-primary">
@@ -60,29 +60,46 @@ function MainFeaturesSection() {
 							oversikt over dosering, beholdning og egne notater.
 						</p>
 						<h3 className="mt-4 font-semibold text-white">
-							SmartTag – en enklere måte å registrere inntak på
+							SmartTag – en enklere måte å registrere medisininntak på
 						</h3>
 						<p className="mt-2">
 							Med Tablaid SmartTag kan du registrere medisininntak ved å holde
-							en kompatibel mobiltelefon mot en NFC-brikke, uten å måtte lete
-							frem det aktuelle legemidlet manuelt i appen.
+							mobilen inntil en NFC-etikett som er knyttet til én eller flere av
+							medisinene dine. Du slipper å lete frem medisinene manuelt i appen,
+							noe som gjør det enklere å følge opp egne medisinrutiner. SmartTag
+							krever en kompatibel mobiltelefon.
 						</p>
 					</FeatureCard>
 					<FeatureCard
-						title="Profildeling – støtte fra mennesker du stoler på"
-						link="/for-deg#deling"
-						linkLabel="Les om deling"
+						title="Funksjonskartlegging – bedre innsikt i egen hverdag"
+						link="/for-deg"
+						linkLabel="Les om funksjonskartlegging"
 					>
 						<p>
-							Med Tablaid kan du gi familie, pårørende eller andre du har tillit
-							til, innsyn i utvalgt informasjon. Det kan gjøre det enklere for
-							dem å støtte deg i hverdagen og gi trygghet både for deg og dem
+							Endringer i eget funksjonsnivå kan skje gradvis og være
+							vanskelige å legge merke til. Med Tablaid kan du gjennom en enkel
+							egenkartlegging få en indikasjon på hvordan du mestrer ulike deler
+							av hverdagen. Ved å gjenta kartleggingen med jevne mellomrom kan du
+							bli mer bevisst på endringer i eget funksjonsnivå.
+						</p>
+					</FeatureCard>
+					<FeatureCard
+						title="Profildeling – trygghet for deg og dine nærmeste"
+						link="/for-deg#deling"
+						linkLabel="Les om profildeling"
+					>
+						<p>
+							Det kan være godt å ha noen som støtter deg i hverdagen. Samtidig
+							kan det være utfordrende for pårørende å vite hvordan de best kan
+							bidra. Med Tablaid kan du gi familie, pårørende eller andre du
+							stoler på, innsyn i utvalgt informasjon. Det kan gjøre det enklere
+							å støtte gode medisinrutiner og gi økt trygghet både for deg og dem
 							som står deg nær.
 						</p>
 						<p className="mt-3">
-							Deling er frivillig. Du velger hvem du deler med, hva du deler
-							innenfor appens delingsmuligheter, og når du vil avslutte
-							delingen.
+							Deling er frivillig. Du velger selv hvem du deler med, hvilke
+							opplysninger du gjør tilgjengelige for hver enkelt, og når du
+							ønsker å avslutte delingen.
 						</p>
 					</FeatureCard>
 					<FeatureCard
@@ -91,10 +108,18 @@ function MainFeaturesSection() {
 						linkLabel="Slik fungerer lavterskeltilbud"
 					>
 						<p>
-							Finn grupper, kurs, møteplasser og aktiviteter som kan hjelpe deg
-							med å ta vare på helsen, utvikle ferdigheter eller gjenvinne
-							funksjon. På sikt ønsker vi å knytte medisinenes bruksområder til
-							relevante helsefremmende tilbud.
+							Å ta vare på egen helse handler om mer enn medisiner og behandling.
+							Tablaid gjør det enklere å oppdage helsefremmende tilbud i
+							nærmiljøet ditt, som frisklivstilbud, selvhjelpsgrupper, kurs,
+							sosiale møteplasser og aktiviteter i regi av organisasjoner og
+							pasientforeninger.
+						</p>
+						<p className="mt-3">
+							Med utgangspunkt i medisinene du registrerer i Medisinskapet, hva
+							du bruker dem for, og hvor du bor, kan Tablaid synliggjøre tilbud
+							som kan være relevante for deg. Disse vises automatisk under
+							«Tilbud for deg» i appen, slik at du kan bli kjent med muligheter
+							du ellers kanskje ikke ville ha oppdaget.
 						</p>
 					</FeatureCard>
 				</div>
@@ -136,10 +161,8 @@ function ControlSection() {
 					Bruk Tablaid på din måte
 				</h2>
 				<p className="mx-auto mt-4 max-w-3xl text-lg text-(--text-secondary)">
-					Bruk Medisinskapet til å holde oversikt over egne legemidler, velg om
-					du vil dele profilen din med noen du stoler på, og utforsk
-					lavterskeltilbud når du ønsker det. Du velger selv hvilke funksjoner
-					du vil bruke.
+					Behovene dine kan endre seg over tid. Du velger selv hvilke funksjoner
+					du ønsker å bruke, og hvem du eventuelt ønsker å involvere.
 				</p>
 			</div>
 		</section>
@@ -151,13 +174,19 @@ function OrganizationsSection() {
 		<section className="mx-[7vw] py-20 section-lighter">
 			<div className="mx-auto max-w-(--max-w) px-6 text-center">
 				<h2 className="text-3xl font-semibold text-white">
-					For organisasjoner – gjør gode tilbud lettere å finne
+					For organisasjoner – nå frem til dem som kan ha nytte av deres tilbud
 				</h2>
 				<p className="mx-auto mt-4 max-w-3xl text-(--text-secondary)">
-					Tilbyr organisasjonen deres aktiviteter, informasjon eller støtte med
-					helserelatert relevans? Dere kan søke om registrering og sende inn
-					tilbud som kan bli synlige for brukerne. Både organisasjoner og tilbud
-					vurderes før publisering.
+					Mange kommuner, frivillige organisasjoner og pasientforeninger tilbyr
+					aktiviteter, kunnskap og støtte som kan bidra til bedre helse og
+					mestring. Tablaid gjør det enklere å synliggjøre disse tilbudene for
+					mennesker som kan ha nytte av dem.
+				</p>
+				<p className="mx-auto mt-3 max-w-3xl text-(--text-secondary)">
+					Tilbyr organisasjonen deres helsefremmende aktiviteter eller tjenester?
+					Dere kan søke om registrering og gjøre tilbudene tilgjengelige for
+					brukerne av Tablaid. Både organisasjoner og tilbud vurderes før
+					publisering.
 				</p>
 				<Link
 					href="/organisasjoner"
@@ -200,8 +229,10 @@ function DevelopmentSection() {
 					Tablaid – et verktøy i videre utvikling
 				</h2>
 				<p className="mx-auto mt-4 max-w-3xl text-lg text-(--text-secondary)">
-					Vi arbeider med å forbedre Tablaid og ønsker å utvikle enkle verktøy
-					som gjør det lettere å følge med på egen helse og funksjon over tid.
+					Tablaid er et norsk helseteknologiselskap som utvikler digitale
+					løsninger med utgangspunkt i menneskers behov i hverdagen.
+					Tablaid-appen er vårt første produkt, og vi arbeider kontinuerlig med å
+					forbedre og videreutvikle den.
 				</p>
 				<div className="flex flex-col justify-center gap-3 mt-7 sm:flex-row">
 					<Link href="/om" className="button-secondary">

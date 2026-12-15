@@ -1,9 +1,4 @@
-@reference "tailwindcss";
-
-/* Tailwind layers */
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 /* ============================================================
    1) TABLAID TOKENS (BRAND COLORS, RADII, SHADOWS)
@@ -18,7 +13,6 @@
 
   /* Surfaces */
   --surface-dark: #0f172a;
-  --surface-darker: #0b1120;
 
   /* Text */
   --text-primary-dark: #f8fafc;
@@ -43,7 +37,7 @@
 
   html,
   body {
-    background: radial-gradient(circle at top left, #1f2937 0, #020617 45%, #000 90%);
+    background: radial-gradient(circle 150vw at top left, #1f2937 0, #0A0F1F 45%, #020617 90%);
     color: var(--text-primary-dark);
     font-family: system-ui, sans-serif;
     margin: 0;
@@ -282,24 +276,6 @@
 }
 
 /* ============================================================
-   PRINT STYLES – HIDE HEADER, FOOTER AND NAVIGATION ON PRINT
-============================================================ */
-@media print {
-
-  header,
-  footer,
-  nav {
-    display: none !important;
-  }
-
-  /* Optional: Remove outer padding for cleaner PDF */
-  body {
-    padding: 0 !important;
-    margin: 0 !important;
-  }
-}
-
-/* ============================================================
    PRINT-OPTIMIZED LAYOUT (HEADERS, SECTIONS, PAGE BREAKS, NUMBERS)
 ============================================================ */
 @media print {
@@ -315,11 +291,17 @@
     }
   }
 
-  /* Remove navigation + footer on printed version */
+  /* Remove header, footer and navigation on printed version */
   header,
   footer,
   nav {
     display: none !important;
+  }
+
+  /* Remove outer padding for cleaner PDF */
+  body {
+    padding: 0 !important;
+    margin: 0 !important;
   }
 
   /* Prevent awkward content splits */
@@ -434,9 +416,3 @@ section {
 * {
   -webkit-tap-highlight-color: transparent;
 }
-
-/* Fjern default knapp-bakgrunn i iOS/Safari */
-/* button {
-  background-color: transparent !important;
-  -webkit-appearance: none;
-} */

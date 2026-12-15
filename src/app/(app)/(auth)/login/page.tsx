@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 export default function LoginPage() {
 	const router = useRouter();
 	return (
-		<main className="min-h-screen bg-[radial-gradient(ellipse_at_top_left,#0b1220,#0b1316)] text-slate-100">
+		<main className="min-h-screen text-slate-100">
 			<div className="grid items-center justify-center grid-cols-1 px-6 py-20 mx-[5vw] max-w-7xl md:grid-cols-12">
 				<section className="space-y-6 md:col-span-6">
 					<h1 className="text-4xl font-extrabold">Velkommen tilbake</h1>

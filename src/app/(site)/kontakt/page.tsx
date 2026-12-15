@@ -9,9 +9,9 @@ export default function KontaktPage() {
 						Ta kontakt med Tablaid
 					</h1>
 					<p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-(--text-secondary)">
-						Har du spørsmål om Tablaid, ønsker du å registrere et helserelatert
-						tilbud, eller vil du diskutere samarbeid eller investering? Ta
-						gjerne kontakt.
+						Har du spørsmål om Tablaid, trenger du hjelp med appen, ønsker du å
+						registrere et helsefremmende tilbud eller vil du diskutere samarbeid
+						eller investering? Ta gjerne kontakt.
 					</p>
 				</div>
 			</section>
@@ -35,9 +35,6 @@ export default function KontaktPage() {
 								>
 									post@tablaid.no
 								</a>{" "}
-								<span className="text-sm text-slate-400">
-									(midlertidig – oppdateres)
-								</span>
 							</p>
 						</article>
 
@@ -63,7 +60,14 @@ export default function KontaktPage() {
 								Samarbeid og presse
 							</h2>
 							<p className="mt-3 text-(--text-secondary)">
-								Kontaktinformasjon for samarbeid og presse kommer.
+								For samarbeid og presse, send e-post til{" "}
+								<a
+									href="mailto:post@tablaid.no"
+									className="text-emerald-300 hover:text-emerald-200"
+								>
+									post@tablaid.no
+								</a>
+								.
 							</p>
 						</article>
 
@@ -84,7 +88,15 @@ export default function KontaktPage() {
 								Brukerstøtte
 							</h2>
 							<p className="mt-3 text-(--text-secondary)">
-								Informasjon om brukerstøtte for appen kommer.
+								Har du spørsmål om bruk av Tablaid eller trenger du hjelp med
+								å installere appen eller testversjonen? Send e-post til{" "}
+								<a
+									href="mailto:post@tablaid.no"
+									className="text-emerald-300 hover:text-emerald-200"
+								>
+									post@tablaid.no
+								</a>
+								.
 							</p>
 						</article>
 
@@ -95,7 +107,19 @@ export default function KontaktPage() {
 							<p className="mt-3 text-(--text-secondary)">
 								Dersom du deltar i utprøvingen av Tablaid, kan du melde inn
 								feil, dele erfaringer og sende forslag til forbedringer direkte
-								gjennom appen.
+								gjennom appen. Du finner tilbakemeldingsfunksjonen under
+								«Profil».
+							</p>
+							<p className="mt-3 text-(--text-secondary)">
+								Dersom du ikke får benyttet funksjonen i appen, kan du sende
+								e-post til{" "}
+								<a
+									href="mailto:post@tablaid.no"
+									className="text-emerald-300 hover:text-emerald-200"
+								>
+									post@tablaid.no
+								</a>
+								.
 							</p>
 							<Link
 								href="/om#test-tablaid"
@@ -105,6 +129,9 @@ export default function KontaktPage() {
 							</Link>
 						</article>
 					</div>
+					<p className="mt-6 text-sm text-(--text-secondary)">
+						Unngå å sende sensitive helseopplysninger via e-post.
+					</p>
 				</div>
 			</section>
 		</main>

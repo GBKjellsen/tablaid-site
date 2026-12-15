@@ -8,7 +8,7 @@ const footerLinkClass =
 export default function Footer() {
 	return (
 		<footer className="mt-20 border-t border-slate-800 bg-slate-950/90">
-			<div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+			<div className="mx-auto max-w-[84rem] px-4 py-14 sm:px-6">
 				<div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
 					<div>
 						<Image
@@ -19,8 +19,7 @@ export default function Footer() {
 							className="mb-4 h-8 w-auto"
 						/>
 						<p className="text-sm leading-relaxed text-slate-400">
-							Tablaid – digitale verktøy for legemiddeloversikt, kontrollert
-							deling og helserelaterte tilbud.
+							Tablaid – brukernær helseteknologi.
 						</p>
 					</div>
 
@@ -50,7 +49,7 @@ export default function Footer() {
 						</li>
 						<li>
 							<Link href="/login" className={footerLinkClass}>
-								Logg inn
+								Logg inn som organisasjon
 							</Link>
 						</li>
 					</FooterLinkGroup>
@@ -81,17 +80,12 @@ export default function Footer() {
 								Bli med og test Tablaid
 							</Link>
 						</li>
-						<li>
-							<Link href="/support" className={footerLinkClass}>
-								Støtt Tablaid (formål oppdateres)
-							</Link>
-						</li>
 					</FooterLinkGroup>
 
 					<FooterLinkGroup title="Informasjon">
 						<li>
 							<Link href="/personvern" className={footerLinkClass}>
-								Personvern (venter på oppdatering)
+								Personvern
 							</Link>
 						</li>
 						<li>
@@ -102,12 +96,18 @@ export default function Footer() {
 								Legemiddelvett
 							</Link>
 						</li>
+						<li>
+							<Link href="/en" className={footerLinkClass}>
+								English
+							</Link>
+						</li>
 					</FooterLinkGroup>
 				</div>
 
 				<div className="mt-12 border-t border-slate-800 pt-6 text-center">
 					<p className="text-xs text-slate-500">
-						© {new Date().getFullYear()} Tablaid. Alle rettigheter forbeholdt.
+						© {new Date().getFullYear()} Tablaid AS. Alle rettigheter
+						forbeholdt.
 					</p>
 				</div>
 			</div>
