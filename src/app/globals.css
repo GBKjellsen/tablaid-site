@@ -4,6 +4,8 @@
    1) TABLAID TOKENS (BRAND COLORS, RADII, SHADOWS)
 ============================================================ */
 :root {
+  --max-w: 88rem;
+
   /* Brand */
   --brand-emerald-50: #ecfdf5;
   --brand-emerald-100: #d1fae5;
