@@ -11,12 +11,11 @@ export default function LoginPage() {
 				<section className="space-y-6 md:col-span-6">
 					<h1 className="text-4xl font-extrabold">Velkommen tilbake</h1>
 					<p className="max-w-xl text-slate-300">
-						Logg inn på organisasjonskontoen din for å administrere tilbud,
-						deltakere og organisasjonsprofilen.
+						Logg inn på organisasjonskontoen din for å administrere tilbud og
+						organisasjonsprofilen.
 					</p>
 					<ul className="space-y-2 text-slate-300">
 						<li>Administrer aktive og kommende tilbud</li>
-						<li>Følg med på deltakelse og registreringer</li>
 						<li>Se modereringsstatus for innsendte tilbud</li>
 						<li>Oppdater organisasjonsprofilen din</li>
 					</ul>

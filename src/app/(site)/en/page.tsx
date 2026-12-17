@@ -159,6 +159,54 @@ export default function EnglishPage() {
 						practical healthcare needs while building on our existing
 						technological foundation.
 					</p>
+					<p className="mt-4 max-w-3xl text-(--text-secondary)">
+						Initially, Tablaid is focused on the Norwegian market. Continued
+						application of our technology may offer opportunities across
+						different parts of the health and care sector.
+					</p>
+					<div className="mt-8 grid gap-6 sm:grid-cols-2">
+						<article className="card">
+							<h3 className="text-lg font-semibold text-emerald-300">
+								Individuals and families
+							</h3>
+							<p className="mt-3 text-(--text-secondary)">
+								The Tablaid app provides digital tools for medication
+								management, self-assessment, support from trusted individuals
+								and access to health-promoting services.
+							</p>
+						</article>
+						<article className="card">
+							<h3 className="text-lg font-semibold text-emerald-300">
+								Municipalities, organisations and healthcare providers
+							</h3>
+							<p className="mt-3 text-(--text-secondary)">
+								The organisation platform provides a channel for sharing
+								health-promoting activities, information and support services.
+								Further development may also support preventive health and
+								self-management.
+							</p>
+						</article>
+						<article className="card">
+							<h3 className="text-lg font-semibold text-emerald-300">
+								Specialist and private health and care services
+							</h3>
+							<p className="mt-3 text-(--text-secondary)">
+								Potential future applications could include digital patient
+								pathways, patient preparation and follow-up, and support at
+								home. These are areas for further exploration and assessment.
+							</p>
+						</article>
+						<article className="card">
+							<h3 className="text-lg font-semibold text-emerald-300">
+								International opportunities
+							</h3>
+							<p className="mt-3 text-(--text-secondary)">
+								In the longer term, the technology could be adapted for other
+								markets, taking account of local languages, health systems,
+								medicines databases and regulatory requirements.
+							</p>
+						</article>
+					</div>
 				</div>
 			</section>
 
@@ -182,6 +230,29 @@ export default function EnglishPage() {
 						revenue. Through the reuse and further development of existing
 						technology, we aim to establish a foundation for sustainable growth.
 					</p>
+					<h3 className="mt-8 text-xl font-semibold text-emerald-300">
+						What could investment support?
+					</h3>
+					<p className="mt-3 max-w-3xl text-(--text-secondary)">
+						Further investment could strengthen Tablaid&apos;s product
+						development and commercial execution. More information about
+						capital requirements, the funding plan and milestones can be
+						discussed with prospective investors.
+					</p>
+					<ul className="mt-4 space-y-2 list-disc list-inside text-(--text-secondary)">
+						<li>Piloting and documenting user and customer value.</li>
+						<li>
+							Further development of existing products and the user experience.
+						</li>
+						<li>Developing new solutions and commercial collaborations.</li>
+						<li>
+							Privacy, information security and necessary regulatory
+							clarifications.
+						</li>
+						<li>
+							Strengthening development capacity and commercial execution.
+						</li>
+					</ul>
 				</div>
 			</section>
 

@@ -9,8 +9,9 @@ export default function SmartTagOrderPage() {
 
       <p className="text-lg text-slate-300 text-center mb-10">
         Med Tablaid SmartTag kan du registrere medisininntak ved å holde en
-        kompatibel mobiltelefon mot en støttet NFC-brikke, uten å lete frem
-        legemidlet manuelt i appen.
+        kompatibel mobiltelefon inntil en NFC-etikett som er knyttet til én
+        eller flere av medisinene dine. Du slipper å lete frem medisinene
+        manuelt i appen.
       </p>
 
       {/* CARD */}

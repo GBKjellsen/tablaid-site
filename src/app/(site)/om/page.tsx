@@ -240,6 +240,11 @@ function DevelopmentSection() {
 					egen helse og funksjon over tid. Brukernes erfaringer og behov står
 					sentralt i dette arbeidet.
 				</p>
+				<p className="mt-3 max-w-3xl text-(--text-secondary)">
+					Parallelt utforsker vi hvordan teknologien og kompetansen vi har
+					utviklet, kan benyttes i nye løsninger innen helse- og
+					omsorgssektoren.
+				</p>
 			</div>
 		</section>
 	);

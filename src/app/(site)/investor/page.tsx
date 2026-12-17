@@ -166,6 +166,18 @@ function StatusSection() {
 					informasjon om kapitalbehov, finansieringsplan og milepæler presenteres
 					i dialog med aktuelle investorer.
 				</p>
+				<ul className="mt-4 space-y-2 list-disc list-inside text-(--text-secondary)">
+					<li>Pilotering og dokumentasjon av bruker- og kundeverdi.</li>
+					<li>
+						Videreutvikling av eksisterende produkter og brukeropplevelse.
+					</li>
+					<li>Utvikling av nye løsninger og kommersielle samarbeid.</li>
+					<li>
+						Personvern, informasjonssikkerhet og nødvendige regulatoriske
+						avklaringer.
+					</li>
+					<li>Styrking av utviklingskapasitet og kommersiell gjennomføring.</li>
+				</ul>
 			</div>
 		</section>
 	);
@@ -179,17 +191,53 @@ function MarketSection() {
 					Ett teknologisk fundament – flere markedsmuligheter
 				</h2>
 				<p className="mt-4 max-w-3xl text-(--text-secondary)">
-					Gjennom eksisterende produktutvikling og videre anvendelse av
-					teknologien ser Tablaid muligheter innen flere deler av helse- og
-					omsorgssektoren. Mulige anvendelser omfatter digitale verktøy for
-					privatpersoner og pårørende, formidling av tilbud fra kommuner og
-					organisasjoner, og løsninger som kan støtte forebyggende helsearbeid
-					og egenmestring.
+					Tablaid retter seg i første omgang mot det norske markedet. Gjennom
+					videre anvendelse av teknologien ser vi muligheter innen flere deler
+					av helse- og omsorgssektoren.
 				</p>
-				<p className="mt-3 max-w-3xl text-(--text-secondary)">
-					Disse mulighetene må videreutvikles på grunnlag av dokumenterte
-					brukerbehov, faktisk bruk og relevante avklaringer.
-				</p>
+				<div className="mt-8 grid gap-6 sm:grid-cols-2">
+					<article className="card">
+						<h3 className="text-lg font-semibold text-emerald-300">
+							Privatpersoner og pårørende
+						</h3>
+						<p className="mt-3 text-(--text-secondary)">
+							Tablaid-appen tilbyr digitale verktøy for
+							legemiddelhåndtering, egenkartlegging, støtte fra nærstående og
+							tilgang til helsefremmende tilbud.
+						</p>
+					</article>
+					<article className="card">
+						<h3 className="text-lg font-semibold text-emerald-300">
+							Kommuner, organisasjoner og helseaktører
+						</h3>
+						<p className="mt-3 text-(--text-secondary)">
+							Organisasjonsplattformen gir relevante aktører en kanal for
+							formidling av helsefremmende aktiviteter, kunnskap og
+							støttetilbud. På sikt kan videreutvikling også støtte
+							forebyggende helsearbeid og egenmestring.
+						</p>
+					</article>
+					<article className="card">
+						<h3 className="text-lg font-semibold text-emerald-300">
+							Spesialisthelsetjenesten og private helse- og omsorgstjenester
+						</h3>
+						<p className="mt-3 text-(--text-secondary)">
+							Mulige framtidige anvendelser kan omfatte digitale pasientforløp,
+							pasientforberedelser, oppfølging og støtte i hjemmet. Dette er
+							mulighetsområder som krever videre utforsking og avklaring.
+						</p>
+					</article>
+					<article className="card">
+						<h3 className="text-lg font-semibold text-emerald-300">
+							Internasjonale muligheter
+						</h3>
+						<p className="mt-3 text-(--text-secondary)">
+							På lengre sikt kan teknologien tilpasses andre markeder. En slik
+							tilpasning må ta hensyn til lokale språk, helsesystemer,
+							legemiddeldatabaser og regulatoriske krav.
+						</p>
+					</article>
+				</div>
 			</div>
 		</section>
 	);

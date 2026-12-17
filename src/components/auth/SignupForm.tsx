@@ -99,8 +99,8 @@ export default function SignupForm() {
 					Registrer din organisasjon
 				</h2>
 				<p className="mb-6 text-sm text-center text-slate-400">
-					Bli en del av Tablaid-nettverket for å administrere tilbud og
-					koordinere med deltakere.
+					Registrer organisasjonen for å kunne sende inn og administrere
+					organisasjonens tilbud.
 				</p>
 
 				<OrganizationInfoSection

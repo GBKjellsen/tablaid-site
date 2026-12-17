@@ -72,7 +72,7 @@ function MainFeaturesSection() {
 					</FeatureCard>
 					<FeatureCard
 						title="Funksjonskartlegging – bedre innsikt i egen hverdag"
-						link="/for-deg"
+						link="/for-deg#funksjonskartlegging"
 						linkLabel="Les om funksjonskartlegging"
 					>
 						<p>
@@ -226,7 +226,7 @@ function DevelopmentSection() {
 		<section className="px-6 py-20 section-soft">
 			<div className="mx-auto max-w-(--max-w) text-center">
 				<h2 className="text-3xl font-semibold text-white">
-					Tablaid – et verktøy i videre utvikling
+					Om Tablaid
 				</h2>
 				<p className="mx-auto mt-4 max-w-3xl text-lg text-(--text-secondary)">
 					Tablaid er et norsk helseteknologiselskap som utvikler digitale

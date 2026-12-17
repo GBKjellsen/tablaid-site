@@ -133,6 +133,12 @@ function SharingSection() {
 						For dem som står deg nær, kan det også gi trygghet å ha tilgang til
 						relevant informasjon når du selv ønsker å dele den.
 					</p>
+					<p className="mt-3 text-(--text-secondary)">
+						På sikt ønsker vi også å legge til rette for deling av innsikt fra
+						funksjonskartleggingen, slik at du og dine nærmeste kan få et bedre
+						grunnlag for samtaler om endringer i hverdagen. Hvilke opplysninger
+						og eventuell historikk som kan deles, er ikke endelig avklart.
+					</p>
 					<h3 className="mt-8 text-xl font-semibold text-white">
 						Når kan profildeling være nyttig?
 					</h3>
@@ -151,6 +157,19 @@ function SharingSection() {
 						involvere, bor et annet sted eller ikke har anledning til å møte deg
 						så ofte.
 					</p>
+					<h3 className="mt-8 text-xl font-semibold text-white">
+						Dette kan du dele
+					</h3>
+					<p className="mt-3 text-(--text-secondary)">
+						Innenfor delingsmulighetene i appen kan du blant annet velge å dele:
+					</p>
+					<ul className="mt-3 space-y-2 list-disc list-inside text-(--text-secondary)">
+						<li>Medisiner og dosering.</li>
+						<li>Registrert medisininntak.</li>
+						<li>Egne notater.</li>
+						<li>Beholdning og påminnelser.</li>
+						<li>Lavterskeltilbud.</li>
+					</ul>
 				</div>
 
 				<h3 className="mt-10 text-2xl font-semibold text-center text-white">
@@ -215,15 +234,14 @@ function PrivacySection() {
 					informasjonssikkerhet i utviklingen av Tablaid.
 				</p>
 				<p className="mt-3 max-w-3xl text-(--text-secondary)">
-					I vår personvernerklæring kan du lese mer om hvilke opplysninger vi
-					behandler, hvordan de brukes og beskyttes, og hvilke rettigheter du
-					har.
+					Personvernsiden inneholder foreløpig informasjon, ikke en fullstendig
+					personvernerklæring.
 				</p>
 				<Link
 					href="/personvern"
 					className="mt-5 inline-block text-emerald-300 hover:text-emerald-200"
 				>
-					Les vår personvernerklæring →
+					Les foreløpig informasjon om personvern →
 				</Link>
 			</div>
 		</section>

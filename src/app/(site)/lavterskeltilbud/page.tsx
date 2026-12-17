@@ -237,15 +237,15 @@ function PrivacySection() {
 				</p>
 				<p className="mt-3 max-w-3xl text-(--text-secondary)">
 					Dersom du selv velger å kontakte en arrangør eller melde deg på et
-					tilbud, bestemmer du hvilke opplysninger du ønsker å dele. I vår
-					personvernerklæring kan du lese mer om hvordan Tablaid behandler og
-					beskytter personopplysningene dine.
+					tilbud, bestemmer du hvilke opplysninger du ønsker å dele.
+					Personvernsiden inneholder foreløpig informasjon, ikke en fullstendig
+					personvernerklæring.
 				</p>
 				<Link
 					href="/personvern"
 					className="mt-5 inline-block text-emerald-300 hover:text-emerald-200"
 				>
-					Les vår personvernerklæring →
+					Les foreløpig informasjon om personvern →
 				</Link>
 			</div>
 		</section>

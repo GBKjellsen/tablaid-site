@@ -208,7 +208,7 @@ function PrivacySection() {
 					href="/personvern"
 					className="mt-5 inline-block text-emerald-300 hover:text-emerald-200"
 				>
-					Les mer om personvern →
+					Les foreløpig informasjon om personvern →
 				</Link>
 			</div>
 		</section>
